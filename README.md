@@ -11,8 +11,8 @@ I'm building my technical foundations through hands-on projects and continuous l
 
 ## 🛠️ Projects
 
-### Dukkanah — Shop Management Web App
-A simple web application for managing shop inventory, purchases, and profit tracking. Built with AI-assisted development and connected to Supabase.
+### [Dukkanak — Shop Management Web App](https://dukkanak.netlify.app/)
+A web application for managing shop inventory, purchases, and profit tracking. Built with AI-assisted development and connected to Supabase.
 
 ## 🎯 Interests
 - Artificial Intelligence
